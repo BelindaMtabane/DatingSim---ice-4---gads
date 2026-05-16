@@ -321,7 +321,7 @@ GameObject:
   - component: {fileID: 163471853}
   - component: {fileID: 163471855}
   m_Layer: 5
-  m_Name: InputField (TMP)
+  m_Name: player input
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -498,7 +498,7 @@ GameObject:
   - component: {fileID: 296232768}
   - component: {fileID: 296232767}
   m_Layer: 5
-  m_Name: DIALOGUE
+  m_Name: ai DIALOGUE panel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -837,7 +837,7 @@ GameObject:
   - component: {fileID: 547702724}
   - component: {fileID: 547702723}
   m_Layer: 5
-  m_Name: DIALOGUE (1)
+  m_Name: panel for input
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1049,7 +1049,7 @@ GameObject:
   - component: {fileID: 784677495}
   - component: {fileID: 784677494}
   m_Layer: 5
-  m_Name: Panel
+  m_Name: background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1272,7 +1272,7 @@ GameObject:
   - component: {fileID: 1174357428}
   - component: {fileID: 1174357427}
   m_Layer: 5
-  m_Name: TITLE (2)
+  m_Name: AI title
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1454,7 +1454,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: DATING SIM<3
+  m_text: DATING\CHATTING SIM<3
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
   m_sharedMaterial: {fileID: 2140032, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
@@ -1684,7 +1684,7 @@ GameObject:
   - component: {fileID: 1786454101}
   - component: {fileID: 1786454100}
   m_Layer: 5
-  m_Name: COMPLETE
+  m_Name: send button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1974,7 +1974,7 @@ GameObject:
   - component: {fileID: 1883737975}
   - component: {fileID: 1883737974}
   m_Layer: 5
-  m_Name: Text (TMP)
+  m_Name: DIALOGUE
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2027,8 +2027,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20.55
-  m_fontSizeBase: 20.55
+  m_fontSize: 14.18
+  m_fontSizeBase: 14.18
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2111,7 +2111,7 @@ GameObject:
   - component: {fileID: 2147080371}
   - component: {fileID: 2147080370}
   m_Layer: 5
-  m_Name: TITLE (1)
+  m_Name: player title
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
